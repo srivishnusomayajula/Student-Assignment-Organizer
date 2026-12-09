@@ -125,7 +125,7 @@ Testing was performed using MIT App Inventor's Test in Web environment.
 | Reminder preference storage | Passed |
 | Persistent storage in web preview | Passed |
 | Completion sound | Passed |
-| Automatic deadline notification | Pending |
+| Automatic deadline notification | Passed |
 
 During testing, the application successfully saved multiple assignments with different deadlines and reminder preferences.
 
